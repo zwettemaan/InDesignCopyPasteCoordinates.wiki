@@ -21,7 +21,7 @@ The solutions we create for our customers repay for themselves within weeks or m
 
 https://github.com/zwettemaan/InDesignCopyPasteCoordinates/archive/master.zip
 
-Installation instructions can be found in the README.txt inside the .zip file as well as further below on this web page.
+Installation instructions can be found in the README.md text file inside the .zip file as well as further below on this web page.
 
 ## Using The Scripts
 
