@@ -9,7 +9,7 @@ A set of scripts for Adobe® InDesign®
 
 These were first shown during the <a href="https://creativeproweek.com/session/creativewow-sneak-peeks-creative-developers/">CreativeWOW!</a> session at the <a href="https://creativeproweek.com/">CreativeProWeek 2019</a> in Seattle.
 
-We make a living automating creative workflows, large and small. These scripts are a free sample of our work.
+At Rorohiko, we make a living automating creative workflows, large and small. These scripts are a free sample of our work.
 
 If your workflow is hampered by boring or repetitive tasks, inquire at
 
