@@ -1,4 +1,4 @@
-# Copy/Paste Coordinates For Adobe® InDesign®
+# Copy/Paste Coordinates for Adobe® InDesign®
 ```
 CopyCoordinates.jsx
 PasteCoordinates.jsx
@@ -23,7 +23,7 @@ https://github.com/zwettemaan/InDesignCopyPasteCoordinates/archive/master.zip
 
 Installation instructions can be found in the README.md text file inside the .zip file as well as further below on this web page.
 
-## Using The Scripts
+## Using the Scripts
 
 Select a single page item, and with the page item still selected, run the `CopyCoordinates.jsx` script. It will copy the coordinates of the page item, ready to be pasted back in.
 
@@ -47,23 +47,7 @@ E.g. if you copy the top-left corner, this variant of the `Paste….jsx` script 
 
 To make this set of scripts efficient to use, it is highly recommended that you set up some keyboard shortcuts from them.
 
-Use the _Edit – Keyboard Shortcuts…_ menu item
-
-You can leave the _[Default]_ set selected, or you can create a new one. If you leave _[Default]_ selected, InDesign will automatically create a new set for you when it needs to.
-
-Select the product area _Scripts_.
-
-Find the `CopyCoordinates.jsx` script, and assign a shortcut key (I use _Ctrl-Shift-C_)
-
-Find the `PasteCoordinates.jsx` script, and assign a shortcut key (I use _Ctrl-Shift-V_)
-
-Find the `PasteSameReferencePointCoordinates.jsx` script, and assign a shortcut key (I use _Ctrl-Alt-Shift-V_ or _Crtl-Opt-Shift-V_)
-
-Close the dialogs.
-
-Now, copying and pasting coordinates becomes very easy and quick to do by means of the keyboard shortcuts.
-
-## Installing the scripts
+## Installing the Scripts
 
 Start Adobe® InDesign®.
 
@@ -95,6 +79,8 @@ Make sure to drag into _Scripts Panel_ and not into _Scripts_.
 Switch back to InDesign. The scripts should now be listed ‘inside’ the _User_ entry on the _Scripts_ Panel.
 
 <img src="https://github.com/zwettemaan/InDesignCopyPasteCoordinates/wiki/images/scriptspanel.png" width="300">
+
+## Assigning Keyboard Shortcuts
 
 Select the _Edit – Keyboard Shortcuts…_ menu item.
 
